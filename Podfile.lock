@@ -1,5 +1,5 @@
 PODS:
-  - FunctionalSwift (1.8.1)
+  - FunctionalSwift (2.0.0)
   - SwiftLint (0.39.2)
 
 DEPENDENCIES:
@@ -15,9 +15,9 @@ EXTERNAL SOURCES:
     :path: "./"
 
 SPEC CHECKSUMS:
-  FunctionalSwift: 4184e0cf89de1789baf9a0317ef584c68923df57
+  FunctionalSwift: 74c5725ca6c4511ce4878e954ab7e3d8e3351a49
   SwiftLint: 22ccbbe3b8008684be5955693bab135e0ed6a447
 
 PODFILE CHECKSUM: 5f38cf5730609ea1c86a04eda2297e1271b473eb
 
-COCOAPODS: 1.10.0
+COCOAPODS: 1.11.3

@@ -5,6 +5,22 @@
 ### NEXT_VERSION_DESCRIPTION_BEGIN
 ### NEXT_VERSION_DESCRIPTION_END
 
+## [2.0.0] (11-11-2022)
+
+* Сборка переведена на Xcode14
+
+## [1.8.4] (10-11-2022)
+
+* Установлены флаги BUILD_LIBRARY_FOR_DISTRIBUTION и APPLICATION_EXTENSION_API_ONLY
+
+## [1.8.3] (27-10-2022)
+
+* Исправлена сборка xcframework
+
+## [1.8.2] (24-10-2022)
+
+* Удалены *.swiftsourceinfo из xcframework
+
 ## [1.8.1] (23-06-2022)
 
 * Настроена выкладка библиотеки на https://git.yoomoney.ru/
