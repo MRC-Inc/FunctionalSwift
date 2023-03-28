@@ -22,7 +22,6 @@
  */
 
 // swiftlint:disable line_length
-// swiftlint:disable opening_brace
 // swiftlint:disable large_tuple
 
 public func curry<A, B>(_ function: @escaping (A) -> B) -> (A) -> B {
@@ -106,5 +105,4 @@ public func curry<A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U>
 }
 
 // swiftlint:enable large_tuple
-// swiftlint:enable opening_brace
 // swiftlint:enable line_length

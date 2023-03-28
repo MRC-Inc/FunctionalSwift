@@ -65,7 +65,7 @@ public func zip<L, R>(_ promises: [Promise<L, R>]) -> Promise<L, [R]> {
     } else {
         promises.forEach { promise in
             _ = promise
-                .right { value in
+                .right { _ in
                     PromiseQueue.barrier.sync {
                         resolved += 1
                         if resolved == total {

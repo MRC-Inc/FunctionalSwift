@@ -4,8 +4,11 @@ platform :ios, '9.0'
 use_frameworks!
 
 target 'FunctionalSwiftExamplePods' do
-  pod 'SwiftLint'
   pod 'FunctionalSwift', :path => './'
+end
+
+abstract_target 'FunctionalSwiftLinter' do
+  pod 'SwiftLint', '~> 0.49.1'
 end
 
 post_install do |installer|
