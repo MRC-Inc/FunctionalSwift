@@ -33,8 +33,23 @@
 		244F7D105EAD4A1A271260D9 /* Monoid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7EED18E791AD0F7B5E62 /* Monoid.swift */; };
 		244F7D26B24B0C3E216C266B /* Optional+Functional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7C5E89AFFBCBB76A464F /* Optional+Functional.swift */; };
 		244F7D4F9FDF09AF0067A343 /* Optional+Functional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7C5E89AFFBCBB76A464F /* Optional+Functional.swift */; };
-		244F7F752EB3C37BF4266698 /* PreludeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7242C1F043958C360E38 /* PreludeTests.swift */; };
 		244F7FE74CC7363E5F904E42 /* Operators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F74B21881F5049D82BE96 /* Operators.swift */; };
+		25DF1E692B5DB8BA0020BF78 /* Array+Functional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7E136ECC332C77733736 /* Array+Functional.swift */; };
+		25DF1E6A2B5DB8BA0020BF78 /* Result.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F70D98D9B9CADEE97FB88 /* Result.swift */; };
+		25DF1E6B2B5DB8BA0020BF78 /* Operators.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F74B21881F5049D82BE96 /* Operators.swift */; };
+		25DF1E6C2B5DB8BA0020BF78 /* Monoid.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7EED18E791AD0F7B5E62 /* Monoid.swift */; };
+		25DF1E6D2B5DB8BA0020BF78 /* Dictionary+Functional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7C77AF6E00F4F19BCEC2 /* Dictionary+Functional.swift */; };
+		25DF1E6E2B5DB8BA0020BF78 /* Either.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7DBAA85412252B1A54CD /* Either.swift */; };
+		25DF1E6F2B5DB8BA0020BF78 /* Optional+Functional.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7C5E89AFFBCBB76A464F /* Optional+Functional.swift */; };
+		25DF1E702B5DB8BF0020BF78 /* Collection+Split.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F708F18BEB3C1F57314AE /* Collection+Split.swift */; };
+		25DF1E712B5DB8BF0020BF78 /* Curry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 402EB4DB764B34B12BE2E9D5 /* Curry.swift */; };
+		25DF1E722B5DB8BF0020BF78 /* Prelude.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F7FDAB81445EB02FC1A52 /* Prelude.swift */; };
+		25DF1E732B5DB8C20020BF78 /* MVar.swift in Sources */ = {isa = PBXBuildFile; fileRef = 244F74E6802B6ED376D71522 /* MVar.swift */; };
+		25DF1E742B5DB8C70020BF78 /* PromiseState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058826CBF8380005B3DC /* PromiseState.swift */; };
+		25DF1E752B5DB8C70020BF78 /* PromiseObserver.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058926CBF8380005B3DC /* PromiseObserver.swift */; };
+		25DF1E762B5DB8C70020BF78 /* Promise+Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058726CBF8380005B3DC /* Promise+Error.swift */; };
+		25DF1E772B5DB8C70020BF78 /* Promise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058626CBF8370005B3DC /* Promise.swift */; };
+		25DF1E782B5DB8C70020BF78 /* PromiseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058526CBF8370005B3DC /* PromiseFunctions.swift */; };
 		3992058A26CBF8380005B3DC /* PromiseFunctions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058526CBF8370005B3DC /* PromiseFunctions.swift */; };
 		3992058B26CBF8380005B3DC /* Promise.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058626CBF8370005B3DC /* Promise.swift */; };
 		3992058C26CBF8380005B3DC /* Promise+Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058726CBF8380005B3DC /* Promise+Error.swift */; };
@@ -51,8 +66,6 @@
 		3992059F26CBF8550005B3DC /* Promise+Error.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058726CBF8380005B3DC /* Promise+Error.swift */; };
 		399205A026CBF8550005B3DC /* PromiseState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3992058826CBF8380005B3DC /* PromiseState.swift */; };
 		399205A626CC0CC30005B3DC /* PromiseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 399205A526CC0CC30005B3DC /* PromiseTests.swift */; };
-		3AA6354D26DD1DD4009FEE52 /* Quick.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3AA6354B26DD1DD4009FEE52 /* Quick.xcframework */; };
-		3AA6354E26DD1DD4009FEE52 /* Nimble.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3AA6354C26DD1DD4009FEE52 /* Nimble.xcframework */; };
 		3ACD61062864779200338FEA /* FunctionalSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 244F7D715EF25836D511378B /* FunctionalSwift.framework */; };
 		402EB2B35E6F43B9E9978B4D /* Curry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 402EB4DB764B34B12BE2E9D5 /* Curry.swift */; };
 		402EB486E1BFB8E7666B5C1A /* Curry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 402EB4DB764B34B12BE2E9D5 /* Curry.swift */; };
@@ -74,7 +87,6 @@
 		E0E34AB724D8072000FD0E85 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = E0E34A8F24D8066900FD0E85 /* ViewController.swift */; };
 		E0E34AB824D8072500FD0E85 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E0E34A9424D8066A00FD0E85 /* Assets.xcassets */; };
 		E0E34AB924D8072900FD0E85 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = E0E34A9624D8066A00FD0E85 /* LaunchScreen.storyboard */; };
-		E0E34ABC24D8077A00FD0E85 /* Podfile in Resources */ = {isa = PBXBuildFile; fileRef = E0E34ABB24D8077A00FD0E85 /* Podfile */; };
 		E0E34ABF24D8091300FD0E85 /* FunctionalSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 244F7D715EF25836D511378B /* FunctionalSwift.framework */; };
 		E0E34AC024D8091300FD0E85 /* FunctionalSwift.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 244F7D715EF25836D511378B /* FunctionalSwift.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
@@ -144,7 +156,6 @@
 		244F708F18BEB3C1F57314AE /* Collection+Split.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Collection+Split.swift"; sourceTree = "<group>"; };
 		244F70D98D9B9CADEE97FB88 /* Result.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Result.swift; sourceTree = "<group>"; };
 		244F70FEB6DACD805FF97447 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.info; path = Info.plist; sourceTree = "<group>"; };
-		244F7242C1F043958C360E38 /* PreludeTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PreludeTests.swift; sourceTree = "<group>"; };
 		244F72484354DE9341140658 /* CollectionSplitTests.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CollectionSplitTests.swift; sourceTree = "<group>"; };
 		244F73E5EFC705630DB63FD4 /* Cartfile.private */ = {isa = PBXFileReference; lastKnownFileType = file.private; path = Cartfile.private; sourceTree = "<group>"; };
 		244F74B21881F5049D82BE96 /* Operators.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Operators.swift; sourceTree = "<group>"; };
@@ -160,6 +171,7 @@
 		244F7E136ECC332C77733736 /* Array+Functional.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Array+Functional.swift"; sourceTree = "<group>"; };
 		244F7EED18E791AD0F7B5E62 /* Monoid.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; name = Monoid.swift; path = Types/Monoid.swift; sourceTree = "<group>"; };
 		244F7FDAB81445EB02FC1A52 /* Prelude.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Prelude.swift; sourceTree = "<group>"; };
+		25DF1E602B5DB84C0020BF78 /* FunctionalSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = FunctionalSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		3992058526CBF8370005B3DC /* PromiseFunctions.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = PromiseFunctions.swift; sourceTree = "<group>"; };
 		3992058626CBF8370005B3DC /* Promise.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Promise.swift; sourceTree = "<group>"; };
 		3992058726CBF8380005B3DC /* Promise+Error.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "Promise+Error.swift"; sourceTree = "<group>"; };
@@ -199,6 +211,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		25DF1E5D2B5DB84C0020BF78 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E04EB0FA1F5567B700D08B5D /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -217,8 +236,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3AA6354D26DD1DD4009FEE52 /* Quick.xcframework in Frameworks */,
-				3AA6354E26DD1DD4009FEE52 /* Nimble.xcframework in Frameworks */,
 				3ACD61062864779200338FEA /* FunctionalSwift.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -278,6 +295,7 @@
 				E06475971FCED8DF002BF3FB /* FunctionalSwiftTests.xctest */,
 				E0E34A8924D8066900FD0E85 /* FunctionalSwiftExample.app */,
 				E0E34AA124D806B300FD0E85 /* FunctionalSwiftExamplePods.app */,
+				25DF1E602B5DB84C0020BF78 /* FunctionalSwift.framework */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -342,7 +360,6 @@
 				244F70FEB6DACD805FF97447 /* Info.plist */,
 				244F7CEB593B325BD3ECDF37 /* FunctionalSwiftTests.swift */,
 				244F72484354DE9341140658 /* CollectionSplitTests.swift */,
-				244F7242C1F043958C360E38 /* PreludeTests.swift */,
 				399205A526CC0CC30005B3DC /* PromiseTests.swift */,
 			);
 			path = FunctionalSwiftTests;
@@ -411,6 +428,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		25DF1E5B2B5DB84C0020BF78 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E04EB0FB1F5567B700D08B5D /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
@@ -447,6 +471,24 @@
 			name = "FunctionalSwift-iOS";
 			productName = FunctionalSwift;
 			productReference = 244F7D715EF25836D511378B /* FunctionalSwift.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		25DF1E5F2B5DB84C0020BF78 /* FunctionalSwift_Static */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 25DF1E672B5DB84D0020BF78 /* Build configuration list for PBXNativeTarget "FunctionalSwift_Static" */;
+			buildPhases = (
+				25DF1E5B2B5DB84C0020BF78 /* Headers */,
+				25DF1E5C2B5DB84C0020BF78 /* Sources */,
+				25DF1E5D2B5DB84C0020BF78 /* Frameworks */,
+				25DF1E5E2B5DB84C0020BF78 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FunctionalSwift_Static;
+			productName = "FunctionalSwift-iOS-Static";
+			productReference = 25DF1E602B5DB84C0020BF78 /* FunctionalSwift.framework */;
 			productType = "com.apple.product-type.framework";
 		};
 		E04EB0FD1F5567B700D08B5D /* FunctionalSwift-watchOS */ = {
@@ -560,6 +602,11 @@
 						LastSwiftMigration = 1020;
 						ProvisioningStyle = Manual;
 					};
+					25DF1E5F2B5DB84C0020BF78 = {
+						CreatedOnToolsVersion = 14.3.1;
+						DevelopmentTeam = TD2VUF8VF4;
+						ProvisioningStyle = Manual;
+					};
 					E04EB0FD1F5567B700D08B5D = {
 						CreatedOnToolsVersion = 8.3.3;
 						DevelopmentTeam = TD2VUF8VF4;
@@ -604,6 +651,7 @@
 			projectRoot = "";
 			targets = (
 				244F7776E86908E572F3413A /* FunctionalSwift-iOS */,
+				25DF1E5F2B5DB84C0020BF78 /* FunctionalSwift_Static */,
 				E04EB0FD1F5567B700D08B5D /* FunctionalSwift-watchOS */,
 				E04EB10A1F5567F600D08B5D /* FunctionalSwift-macOS */,
 				E06475961FCED8DF002BF3FB /* FunctionalSwiftTests */,
@@ -618,7 +666,13 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E0E34ABC24D8077A00FD0E85 /* Podfile in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		25DF1E5E2B5DB84C0020BF78 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -749,6 +803,29 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		25DF1E5C2B5DB84C0020BF78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				25DF1E6A2B5DB8BA0020BF78 /* Result.swift in Sources */,
+				25DF1E6D2B5DB8BA0020BF78 /* Dictionary+Functional.swift in Sources */,
+				25DF1E772B5DB8C70020BF78 /* Promise.swift in Sources */,
+				25DF1E6C2B5DB8BA0020BF78 /* Monoid.swift in Sources */,
+				25DF1E692B5DB8BA0020BF78 /* Array+Functional.swift in Sources */,
+				25DF1E702B5DB8BF0020BF78 /* Collection+Split.swift in Sources */,
+				25DF1E732B5DB8C20020BF78 /* MVar.swift in Sources */,
+				25DF1E6E2B5DB8BA0020BF78 /* Either.swift in Sources */,
+				25DF1E6F2B5DB8BA0020BF78 /* Optional+Functional.swift in Sources */,
+				25DF1E782B5DB8C70020BF78 /* PromiseFunctions.swift in Sources */,
+				25DF1E712B5DB8BF0020BF78 /* Curry.swift in Sources */,
+				25DF1E742B5DB8C70020BF78 /* PromiseState.swift in Sources */,
+				25DF1E762B5DB8C70020BF78 /* Promise+Error.swift in Sources */,
+				25DF1E752B5DB8C70020BF78 /* PromiseObserver.swift in Sources */,
+				25DF1E6B2B5DB8BA0020BF78 /* Operators.swift in Sources */,
+				25DF1E722B5DB8BF0020BF78 /* Prelude.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		E04EB0F91F5567B700D08B5D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -801,7 +878,6 @@
 			files = (
 				E06475A21FCED8F3002BF3FB /* FunctionalSwiftTests.swift in Sources */,
 				E06475A31FCED8F3002BF3FB /* CollectionSplitTests.swift in Sources */,
-				244F7F752EB3C37BF4266698 /* PreludeTests.swift in Sources */,
 				399205A626CC0CC30005B3DC /* PromiseTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -872,7 +948,7 @@
 				BUILD_LIBRARY_FOR_DISTRIBUTION = YES;
 				CODE_SIGN_IDENTITY = "";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
-				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_STYLE = Manual;
 				DEFINES_MODULE = YES;
 				DEVELOPMENT_TEAM = "";
 				DYLIB_COMPATIBILITY_VERSION = 1;
@@ -1047,6 +1123,217 @@
 			};
 			name = AppStore;
 		};
+		25DF1E642B5DB84D0020BF78 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				INFOPLIST_FILE = FunctionalSwift/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024 YooMoney. All rights reserved.";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu11 gnu++20";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwift;
+				PRODUCT_NAME = FunctionalSwift;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		25DF1E652B5DB84D0020BF78 /* AppStore */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = FunctionalSwift/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024 YooMoney. All rights reserved.";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu11 gnu++20";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwift;
+				PRODUCT_NAME = FunctionalSwift;
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = AppStore;
+		};
+		25DF1E662B5DB84D0020BF78 /* AdHoc */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = TD2VUF8VF4;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_FILE = FunctionalSwift/Info.plist;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "Copyright © 2024 YooMoney. All rights reserved.";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULE_VERIFIER_SUPPORTED_LANGUAGES = "objective-c objective-c++";
+				MODULE_VERIFIER_SUPPORTED_LANGUAGE_STANDARDS = "gnu11 gnu++20";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwift;
+				PRODUCT_NAME = FunctionalSwift;
+				PROVISIONING_PROFILE = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = AdHoc;
+		};
 		E04EB1041F5567B700D08B5D /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -1177,6 +1464,7 @@
 				);
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -1185,6 +1473,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwiftTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -1208,6 +1500,7 @@
 				);
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -1216,6 +1509,10 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwiftTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = AppStore;
 		};
@@ -1226,8 +1523,9 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
-				CODE_SIGN_STYLE = Automatic;
-				DEVELOPMENT_TEAM = TD2VUF8VF4;
+				CODE_SIGN_STYLE = Manual;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = TD2VUF8VF4;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftExample/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1238,6 +1536,8 @@
 				MTL_FAST_MATH = YES;
 				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwiftExample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match Development ru.vanilla.*";
 			};
 			name = Debug;
 		};
@@ -1248,8 +1548,10 @@
 				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
 				CLANG_ENABLE_OBJC_WEAK = YES;
 				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = TD2VUF8VF4;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = TD2VUF8VF4;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftExample/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1260,6 +1562,7 @@
 				PRODUCT_BUNDLE_IDENTIFIER = ru.vanilla.money.FunctionalSwiftExample;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc ru.vanilla.*";
 			};
 			name = AppStore;
 		};
@@ -1472,6 +1775,7 @@
 				);
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftTests/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/../Frameworks",
@@ -1481,6 +1785,10 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = AdHoc;
 		};
@@ -1494,6 +1802,7 @@
 				CODE_SIGN_IDENTITY = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
 				DEVELOPMENT_TEAM = TD2VUF8VF4;
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = TD2VUF8VF4;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
 				INFOPLIST_FILE = FunctionalSwiftExample/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -1505,6 +1814,7 @@
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE = "";
 				PROVISIONING_PROFILE_SPECIFIER = "match AdHoc ru.vanilla.*";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "match AdHoc ru.vanilla.*";
 			};
 			name = AdHoc;
 		};
@@ -1552,6 +1862,16 @@
 				244F7383EC6B4622D7C1D34F /* Debug */,
 				244F70EB19F4A26892EA55B5 /* AppStore */,
 				E0E34AC524D81A9600FD0E85 /* AdHoc */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = AppStore;
+		};
+		25DF1E672B5DB84D0020BF78 /* Build configuration list for PBXNativeTarget "FunctionalSwift_Static" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25DF1E642B5DB84D0020BF78 /* Debug */,
+				25DF1E652B5DB84D0020BF78 /* AppStore */,
+				25DF1E662B5DB84D0020BF78 /* AdHoc */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = AppStore;
