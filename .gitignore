@@ -39,6 +39,14 @@ Carthage/Checkouts
 Carthage/Build
 Carthage/.DS_Store
 
+# SPM
+/.build
+/Packages
+DerivedData/
+.swiftpm/configuration/registries.json
+.swiftpm/xcode/package.xcworkspace/contents.xcworkspacedata
+.netrc
+
 # fastlane
 #
 # It is recommended to not store the screenshots in the git repo. Instead, use fastlane to re-generate the

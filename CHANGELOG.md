@@ -5,6 +5,18 @@
 ### NEXT_VERSION_DESCRIPTION_BEGIN
 ### NEXT_VERSION_DESCRIPTION_END
 
+## [2.2.0] (23-10-2024)
+
+* Add static SPM product
+
+## [2.1.1] (15-10-2024)
+
+* add to gitignore files and directories specifiec for SPM
+
+## [2.1.0] (14-10-2024)
+
+* Support Swift Package Manager (SPM)
+
 ## [2.0.7] (07-02-2024)
 
 * Настройка схемы для сборки статического фреймворка.
