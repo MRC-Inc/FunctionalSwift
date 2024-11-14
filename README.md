@@ -1,4 +1,6 @@
-YooMoney Functional Swift library
+# YooMoney Functional Swift library
+
+![Dependency Manager](https://img.shields.io/badge/Support-SPM%20%7C%20Cocoapods%20%7C%20Carthage-1C7EBE.svg?style=flat)
 
 # Functor
 

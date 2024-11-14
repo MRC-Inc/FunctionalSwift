@@ -5,6 +5,14 @@
 ### NEXT_VERSION_DESCRIPTION_BEGIN
 ### NEXT_VERSION_DESCRIPTION_END
 
+## [2.3.1] (14-11-2024)
+
+* Обновление Swift Package
+
+## [2.3.0] (01-11-2024)
+
+* Remove static product
+
 ## [2.2.0] (23-10-2024)
 
 * Add static SPM product

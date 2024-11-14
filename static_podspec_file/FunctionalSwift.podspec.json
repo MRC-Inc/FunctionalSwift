@@ -1,6 +1,6 @@
 {
   "name": "FunctionalSwift",
-  "version": "2.2.0-static",
+  "version": "2.3.1-static",
   "license": {
     "type": "MIT",
     "file": "LICENSE"
@@ -12,7 +12,7 @@
   "summary": "Categories and arrows (morphisms) for swift language.",
   "source": {
     "git": "ssh://git@bitbucket.yooteam.ru/mi/mobile-money-functional-swift.git",
-    "tag": "2.2.0-static"
+    "tag": "2.3.1-static"
   },
   "module_name": "FunctionalSwift",
   "swift_versions": "5.0",
