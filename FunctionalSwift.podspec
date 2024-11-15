@@ -1,6 +1,6 @@
 Pod::Spec.new do |spec|
   spec.name         = 'FunctionalSwift'
-  spec.version      = '2.3.1'
+  spec.version      = '2.3.2'
   spec.license = {
     :type => "MIT",
     :file => "LICENSE"
@@ -10,7 +10,7 @@ Pod::Spec.new do |spec|
     'Alexander Zalutskiy' => 'metalhead.sanya@gmail.com'
   }
   spec.summary      = 'Categories and arrows (morphisms) for swift language.'
-  spec.source       = { :git => "https://git.yoomoney.ru/scm/sdk/functional-swift.git", :tag => "2.3.1" }
+  spec.source       = { :git => "https://git.yoomoney.ru/scm/sdk/functional-swift.git", :tag => "2.3.2" }
   spec.module_name  = 'FunctionalSwift'
 
   spec.swift_version = '5.0'

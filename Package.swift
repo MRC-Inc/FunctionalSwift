@@ -19,8 +19,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "FunctionalSwiftBinary",
-            url: "https://repo.yoomoney.ru/repository/apple-library/ios/FunctionalSwift/2.3.1/FunctionalSwift.zip",
-            checksum: "d5a8181a448d669f7e32f9e51669c51f73fa4c496203a702294b25c05e19f63b"
+            url: "https://repo.yoomoney.ru/repository/apple-library/ios/FunctionalSwift/2.3.2/FunctionalSwift.zip",
+            checksum: "793bfed24656b31806b53cd16dce87c8a12625248252391c84e4a35556646f49"
         ),
         .target(
             name: "FunctionalSwift",

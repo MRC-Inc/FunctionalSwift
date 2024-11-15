@@ -5,6 +5,10 @@
 ### NEXT_VERSION_DESCRIPTION_BEGIN
 ### NEXT_VERSION_DESCRIPTION_END
 
+## [2.3.2] (15-11-2024)
+
+* Перевыпуск Swift Package
+
 ## [2.3.1] (14-11-2024)
 
 * Обновление Swift Package
